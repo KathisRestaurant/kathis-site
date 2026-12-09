@@ -1,6 +1,6 @@
 # kathisrestaurant.com
 
-Website for **Kathis — American-Indian Wraps** (Yuba Sutter Marketplace, Yuba City, CA).
+Website for **Kathis Rolls and More** (Yuba Sutter Marketplace, Yuba City, CA).
 
 - Plain HTML, no build step. Everything is in `index.html` (styles inline).
 - Photos in `images/`, tab/home-screen icons in `icons/` and `favicon.ico`.
